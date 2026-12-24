@@ -1,0 +1,24 @@
+body{
+    font-family: cursive;
+    background-color: lightgray; 
+    align-items: center;   
+}
+
+h2{
+    text-align: center;
+    margin-top: 70px;
+}
+
+.galary{
+    display: grid;
+    grid-template-columns: repeat(3, 220px);
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.galary img{
+    width: 240px;
+    height: 220px;
+    border-radius: 8px;
+}
